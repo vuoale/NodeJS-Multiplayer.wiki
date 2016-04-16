@@ -18,14 +18,12 @@ Keskeinen asia MEAN-pinossa on, että kaikki komponentit tukevat JavaScriptiä, 
 
 ![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/arkkitehtuuri.jpg)
 
-## Näytöt
-
-![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/mock1.png)
-![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/mock2.png)
+## Mockupit
 
 Ajattelin tehdä pelistä hyvin simppelin, "deathmatch" tyylisen 2D-ammuntapelin, joka on ylhäältäpäin kuvattu. Ideana deathmatchissa on ampua muita pelaajia, ja tapoista tienaa pisteitä. Jos pelaaja kuolee, hän "respawnaa" (herää henkiin uudelleen) hetken kuluttua. Lisäksi ajattelin tehdä peliin chatin, login-systeemin (aluksi kovakoodattu, MongoDB jos aikaa) sekä highscorejen tallennuksen.
 
-**Mockupit pelistä:**
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/mock1.png)
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/mock2.png)
 
 ## Use Cases
 
