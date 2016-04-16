@@ -1,6 +1,6 @@
 ## NodeJS-Multiplayer
-Ohjelmistosuunnittelun harjoitustyö
-Aleksi Vuorela (H8346 / IIO14S1)
+* Ohjelmistosuunnittelun harjoitustyö
+* Aleksi Vuorela (H8346 / IIO14S1)
 
 ## Yleiskuvaus
 
@@ -14,7 +14,14 @@ Uusia teknologioita olisi siis melkoinen läjä opeteltavana. Tätä läjää it
 
 Keskeinen asia MEAN-pinossa on, että kaikki komponentit tukevat JavaScriptiä, eli frontend (client) ja backend (server) voidaan kirjoittaa yhdellä kielellä. Toisin sanoen, PHP:tä ei tarvita lainkaan (onneksi).
 
+## Kokonaisarkkitehtuuri
+
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/arkkitehtuuri.jpg)
+
 ## Näytöt
+
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/mock1.png)
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/mock2.png)
 
 Ajattelin tehdä pelistä hyvin simppelin, "deathmatch" tyylisen 2D-ammuntapelin, joka on ylhäältäpäin kuvattu. Ideana deathmatchissa on ampua muita pelaajia, ja tapoista tienaa pisteitä. Jos pelaaja kuolee, hän "respawnaa" (herää henkiin uudelleen) hetken kuluttua. Lisäksi ajattelin tehdä peliin chatin, login-systeemin (aluksi kovakoodattu, MongoDB jos aikaa) sekä highscorejen tallennuksen.
 
