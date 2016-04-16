@@ -27,8 +27,24 @@ Ajattelin tehdä pelistä hyvin simppelin, "deathmatch" tyylisen 2D-ammuntapelin
 
 ## Use Cases
 
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/usecase.png)
+
+## Käsitemalli
+
+![](https://github.com/vuoale/NodeJS-Multiplayer/blob/master/img/kasitemalli.png)
+
+Tarkoituksella hieman liioiteltu, luultavasti tulen toteuttamaan vain luokat Entity, Player ja Bullet.
+
+## Luokkamalli
+
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/luokkamalli.png)
+
+## Sekvenssikaavio
+
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/sekvenssi.png)
+
 ## Projektisuunnitelma
 
 * Teen projektin yksin, joten vastuu kaikesta on itselläni
 * Työaika arvio: 50 h
-* Työajan seuranta linkki tähän
+* Työajan seuranta linkki tulee tähän joskus
