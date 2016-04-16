@@ -46,7 +46,7 @@ Luokkia lisäillään käsitemallista mikäli aikaa jää toteuttaa enemmän luo
 
 ![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/sekvenssi.png)
 
-Tätä olisi voinut jatkaa vaikka kuinka pitkälle, mutta jo tämän tekemiseen meni kuusi vuotta Violet UML:llä...
+Tätä olisi voinut jatkaa vaikka kuinka pitkälle, mutta jo tämän tekemiseen meni kuusi vuotta Violet UML:llä... Siitä pitäisi kuitenkin selvitä hyvin idean ydin, eli kuinka kommunikaatio eri kerrosten välillä pelaa.
 
 ## Projektisuunnitelma
 
