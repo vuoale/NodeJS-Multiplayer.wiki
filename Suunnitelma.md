@@ -1,0 +1,29 @@
+## NodeJS-Multiplayer
+Ohjelmistosuunnittelun harjoitustyö
+Aleksi Vuorela (H8346 / IIO14S1)
+
+## Yleiskuvaus
+
+Päätin tehdä WWW-palvelinohjelmoinnin harkkatyönä reaaliaikaisen verkkopelin. Ensinnäkin siksi, että peliohjelmointi on aina ollut ykkösjuttuni. Ja siksi, että vihaan PHP:tä...
+
+PHP:lla voidaan tehdä HTTP:n (POST/GET) avulla "semi reaaliaikaisia" verkkopelejä, kuten korttipelit tai shakki. Näissä peleissä pienestä viiveestä ei ole haittaa, mutta reaaliaikaiset verkkopelit vaativat viestien lähettämistä ja vastaanottamista serverin ja clientin välillä n. 60 kertaa sekunnissa, johon HTTP ei yksinään pysty.
+Nykyaikaisista selaimista löytyy tuki WebSocket-teknologialle, joka mahdollistaa reaaliaikaisen yhteyden serverin ja clientin välillä. Harkkatyön tarkoituksena olisi tutkia tätä teknologiaa, ja toteuttaa pieni reaaliaikainen verkkopeli sen avulla.
+
+Tällä hetkellä suosituin WebSocket framework on Socket.IO, joka pyörii NodeJS:än päällä. NodeJS tarvitsee lisäksi web frameworkin, ExpressJS:än. Ajattelin vielä tehdä peliin login-systeemin MongoDB:llä, mikäli aika riittää. 
+Uusia teknologioita olisi siis melkoinen läjä opeteltavana. Tätä läjää itseasiassa kutsutaan MEAN-pinoksi (MongoDB, ExpressJS, AngularJS ja NodeJS), tosin AngularJS tästä puuttuu. AngularJS on tarkoitettu MCV-mallin tekemiseen, mutta peliohjelmoinnissa MVC-mallia ei käytetä, vaan siihen löytyy ihan omat vastineensa. Niihin en kuitenkaan tässä mene, sillä homma on jo muutenkin sen verran laaja.
+
+Keskeinen asia MEAN-pinossa on, että kaikki komponentit tukevat JavaScriptiä, eli frontend (client) ja backend (server) voidaan kirjoittaa yhdellä kielellä. Toisin sanoen, PHP:tä ei tarvita lainkaan (onneksi).
+
+## Näytöt
+
+Ajattelin tehdä pelistä hyvin simppelin, "deathmatch" tyylisen 2D-ammuntapelin, joka on ylhäältäpäin kuvattu. Ideana deathmatchissa on ampua muita pelaajia, ja tapoista tienaa pisteitä. Jos pelaaja kuolee, hän "respawnaa" (herää henkiin uudelleen) hetken kuluttua. Lisäksi ajattelin tehdä peliin chatin, login-systeemin (aluksi kovakoodattu, MongoDB jos aikaa) sekä highscorejen tallennuksen.
+
+**Mockupit pelistä:**
+
+## Use Cases
+
+## Projektisuunnitelma
+
+* Teen projektin yksin, joten vastuu kaikesta on itselläni
+* Työaika arvio: 50 h
+* Työajan seuranta linkki tähän
