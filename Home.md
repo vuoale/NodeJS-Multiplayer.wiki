@@ -1,1 +1,1 @@
-Welcome to the NodeJS-Multiplayer wiki!
+* [Suunnitelma](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Suunnitelma)
