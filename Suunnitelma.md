@@ -29,6 +29,7 @@ Ajattelin tehdä pelistä hyvin simppelin, "deathmatch" tyylisen 2D-ammuntapelin
 
 ![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/usecase.png)
 
+
 ## Käsitemalli
 
 ![](https://github.com/vuoale/NodeJS-Multiplayer/blob/master/img/kasitemalli.png)
@@ -39,9 +40,13 @@ Tarkoituksella hieman liioiteltu, luultavasti tulen toteuttamaan vain luokat Ent
 
 ![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/luokkamalli.png)
 
+Luokkia lisäillään käsitemallista mikäli aikaa jää toteuttaa enemmän luokkia (tuskin).
+
 ## Sekvenssikaavio
 
 ![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/sekvenssi.png)
+
+Tätä olisi voinut jatkaa vaikka kuinka pitkälle, mutta jo tämän tekemiseen meni kuusi vuotta Violet UML:llä...
 
 ## Projektisuunnitelma
 
