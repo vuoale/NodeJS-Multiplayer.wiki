@@ -44,7 +44,7 @@ Viestien mukana voidaan lähettää dataa, ja vastaanotetulla datalla voidaan te
 
 >         else if ...
 
-Tätä funktiota kutsutaan aina, kun näppäintä painetaan. Mikäli painettu näppäin on `D`, lähetetään viesti serverille nimeltä `keyPress`, ja viestin datana lähetetään `inputId:'right'` kuvaamaan oikealle päin liikkumisen näppäintä, sekä `state:true`, joka kertoo, että näppäin on painettu alas (`state:false` lähetetään, kun näppäin nousee takaisin ylös).
+Tätä funktiota kutsutaan aina, kun näppäintä painetaan. Mikäli painettu näppäin on `D`, lähetetään viesti serverille nimeltä `keyPress`, ja viestin datana lähetetään `inputId:'right'` kuvaamaan oikeallepäin liikkumisen näppäintä, sekä `state:true`, joka kertoo, että näppäin on painettu alas (`state:false` lähetetään, kun näppäin nousee takaisin ylös).
 
 **app.js**
 >     socket.on('keyPress',function(data){
@@ -55,6 +55,12 @@ Tätä funktiota kutsutaan aina, kun näppäintä painetaan. Mikäli painettu n�
 
 >         else if ...
 
-Tässä taas on serveri puolen koodia, jossa kuunnellaan viestiä nimeltä `keyPress`. Kun tälläinen viesti saapuu, tarkistetaan datan mukana tulleesta `inputId`:stä, mikä näppäin on kyseessä. Tämän perusteella päivitetään pelaajan `pressingRight` -ominaisuuden arvoksi se, mikä datan mukana tulleen `state`:n arvo on (true/false).
+Tässä taas on serveri puolen koodia, jossa kuunnellaan viestiä nimeltä `keyPress`. Kun tälläinen viesti saapuu, tarkistetaan datan mukana tulleesta `inputId`:stä, mikä näppäin on kyseessä. Tämän perusteella päivitetään pelaajan `pressingRight` -ominaisuuden arvoksi se, mikä datan mukana tulleen `state`:n arvo on (_true/false_).
 
 Viestien lähetys ja vastaanotto toimii monella clientillä yhtäaikaa, joten useampi clientti voi lähettää saman aikaisesti viestin `keyPress` serverille omilla arvoillansa.
+
+### Login
+
+Login-systeemi on tehty **MongoDB**:n avulla. Kun tietokannasta haetaan jotain tietoa funktiolla (esim. `isValidPassword()`, `isUsernameTaken()` ...), siinä esiintyy aina viivettä. Tästä viiveestä johtuen täytyy käyttää JavaScriptin **callback**-funktioita. Nämä ovat peräisin _funktionaalisesta ohjelmoinnista_, enkä niiden yksityiskohtiin tässä mene, sillä en itsekään hanskaa niitä vielä kovin hyvin. Tästä syystä johtuu myös parissa kohtaa koodiani esiintyvä ns. _"callback hell"_, josta varoittelen koodissa etukäteen. Lisätietoja aiheesta löytyy osoitteesta [http://callbackhell.com/](http://callbackhell.com/).
+
+Long story short: Callback-funktiot eivät palauta vastausta heti, kuten normaalit funktiot, vaan vasta myöhemmin jonkin ajan kuluttua, esimerkiksi sitten, kun tiedot on saatu haettua tietokannasta.
