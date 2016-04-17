@@ -44,4 +44,15 @@ Viestien mukana voidaan lähettää dataa, ja vastaanotetulla datalla voidaan te
 
 >         else if ...
 
-Tätä siis kutsutaan aina, kun näppäintä painetaan. Mikäli painettu näppäin on `D`, lähetetään viesti serverille nimeltä `keyPress`, ja viestin datana lähetetään `inputId:'right'` kuvaamaan oikealle päin siirtymistä sekä `state:true`, joka kertoo, että näpäin on painettu alas (`state:false` lähetetään, kun näppäin nousee takaisin ylös).
+Tätä funktiota kutsutaan aina, kun näppäintä painetaan. Mikäli painettu näppäin on `D`, lähetetään viesti serverille nimeltä `keyPress`, ja viestin datana lähetetään `inputId:'right'` kuvaamaan oikealle päin liikkumisen näppäintä, sekä `state:true`, joka kertoo, että näppäin on painettu alas (`state:false` lähetetään, kun näppäin nousee takaisin ylös).
+
+**app.js**
+>     socket.on('keyPress',function(data){
+
+>         if(data.inputId === 'right')
+
+>             player.pressingRight = data.state;
+
+>         else if ...
+
+Tässä taas on serveri puolen koodia, jossa kuunnellaan viestiä nimeltä `keyPress`. Kun tälläinen viesti saapuu, tarkistetaan datan mukana tulleesta `inputId`:stä, mikä näppäin on kyseessä. Tämän perusteella päivitetään pelaajan `pressingRight` -ominaisuuden arvoksi se, mikä datan mukana tulleen `state`:n arvo on (true/false).
