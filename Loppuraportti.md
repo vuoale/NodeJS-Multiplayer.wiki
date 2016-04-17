@@ -74,3 +74,5 @@ Long story short: Callback-funktiot eivät palauta vastausta heti, kuten normaal
 Ennen projektin aloitusta pohdin, onko aihe vähän liian kunnianhimoinen. Täysin uusia teknologioita, joista en ollut ennen kuullutkaan, oli iso läjä opeteltavana. Mielenkiinto aiheeseen kuitenkin oli kova, joten päätin kokeilla. 
 
 Yllätyin positiivisesti siitä, miten hyvin ja sujuvasti kaikki pelasi. Käytetyt teknologiat ovat uusinta uutta, eikä tälläinen varmaan olisi ollut 1-2 vuotta sitten edes mahdollista. Olen hyvin tyytyväinen lopputulokseen, ja tämä harjoitustyö opetti minulle paljon enemmän kuin yksikään aikaisempi. Tulipa tätä tehdessäni myös luettua lähes kokonaan kirja JavaScriptistä ([JavaScript: The Good Parts](http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf)) ja tykästyin kieleen kovasti, kun syksyllä minulle jäi siitä huono maku suuhun.
+
+Arvosanaksi antaisin itselleni työstä 5.
