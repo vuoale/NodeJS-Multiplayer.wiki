@@ -33,7 +33,7 @@ Socket.IO on kaikista suosituin WebSocket-framework tällä hetkellä. Sen toimi
 * Serveri lähettää viestin -> client kuuntelee TAI
 * Client lähettää viestin -> serveri kuuntelee
 
-Viestien mukana voidaan lähettää dataa, ja vastaanotetulla datalla voidaan tehdä mitä lystää. Pieni esimerkki koodistani demonstroimaan tätä:
+Viestien mukana voidaan lähettää dataa, ja vastaanotetulla datalla voidaan tehdä mitä lystää. Esimerkiksi serveri ei tiedä, milloin client painaa vaikkapa oikeallepäin näppäintä, vaan clientin täytyy lähettää viesti serverille aina kun inputtia tapahtuu. Pieni esimerkki koodistani demonstroimaan tätä:
 
 **index.html**
 >     document.onkeydown = function(event){
