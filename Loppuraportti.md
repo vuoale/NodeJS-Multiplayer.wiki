@@ -6,3 +6,15 @@
 ## Johdanto
 
 Suurin osa loppuraportilta vaadituista asioista löytyy jo [Suunnitelmasta](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Suunnitelma), joka on tehty Ohjelmistosuunnittelu-kurssin harjoitustyönä. Tämän vuoksi suunnitelmaan on panostettu huomattavasti tavallista enemmän. Suunnitelmaa on tehty jatkuvasti projektin edetessä, ja kaikki suunnitelluista asioista on myös toteutettu lopulliseen peliin. Siispä kannattaa lukea aluksi suunnitelma läpi kokonaan, sillä en lähde kopioimaan sitä tähän, vaan keskityn teknisen toteutuksen kuvaamiseen sekä loppu analyysiin.
+
+## Tekninen toteutus
+
+### Koodista
+
+Koodi on kommentoitu ehkä vähän turhankin tarkasti. Syynä tähän on, että NodeJS:ää koodaamatonkin ymmärtäisi, mitä oikein tapahtuu. En itsekään ollut koodannut NodeJS:ää ennen tätä, joten tarkka kommentointi oli myös itseäni varten, jotta olisin täysin perillä kaikesta.
+
+Koodi on jaettu kahteen tiedostoon. Kaikki serveri puolen koodi löytyy juurihakemistossa olevasta **app.js** -tiedostosta. Clientti puolen koodi taas löytyy **client/index.html** -tiedostosta.
+
+### Pelistä
+
+Kyseessähän on palvelinohjelmoinnin kurssi, joten keskityin pelissä täysin multiplayer-aspektiin, en ulkonäköön tai pelimekaniikkoihin. Tästä syystä peli on hyvin karun näköinen eikä siinä ole juurikaan tekemistä. Seuraavaksi käyn läpi alueittain pelin toiminnan yleisellä tasolla.
