@@ -64,3 +64,13 @@ Viestien lähetys ja vastaanotto toimii monella clientillä yhtäaikaa, joten us
 Login-systeemi on tehty **MongoDB**:n avulla. Kun tietokannasta haetaan jotain tietoa funktiolla (esim. `isValidPassword()`, `isUsernameTaken()` ...), siinä esiintyy aina viivettä. Tästä viiveestä johtuen täytyy käyttää JavaScriptin **callback**-funktioita. Nämä ovat peräisin _funktionaalisesta ohjelmoinnista_, enkä niiden yksityiskohtiin tässä mene, sillä en itsekään hanskaa niitä vielä kovin hyvin. Tästä syystä johtuu myös parissa kohtaa koodiani esiintyvä ns. _"callback hell"_, josta varoittelen koodissa etukäteen. Lisätietoja aiheesta löytyy osoitteesta [http://callbackhell.com/](http://callbackhell.com/).
 
 Long story short: Callback-funktiot eivät palauta vastausta heti, kuten normaalit funktiot, vaan vasta myöhemmin jonkin ajan kuluttua, esimerkiksi sitten, kun tiedot on saatu haettua tietokannasta.
+
+## Ajan käyttö
+
+* [Tuntikirjanpito](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Tuntikirjanpito)
+
+## Itsearvio
+
+Ennen projektin aloitusta pohdin, onko aihe vähän liian kunnianhimoinen. Täysin uusia teknologioita, joista en ollut ennen kuullutkaan, oli iso läjä opeteltavana. Mielenkiinto aiheeseen kuitenkin oli kova, joten päätin kokeilla. 
+
+Yllätyin positiivisesti siitä, miten hyvin ja sujuvasti kaikki pelasi. Käytetyt teknologiat ovat uusinta uutta, eikä tälläinen varmaan olisi ollut 1-2 vuotta sitten edes mahdollista. Olen hyvin tyytyväinen lopputulokseen, ja tämä harjoitustyö opetti minulle paljon enemmän kuin yksikään aikaisempi. Tulipa tätä tehdessäni myös luettua lähes kokonaan kirja JavaScriptistä ([JavaScript: The Good Parts](http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf)) ja tykästyin kieleen kovasti, kun syksyllä minulle jäi siitä huono maku suuhun.
