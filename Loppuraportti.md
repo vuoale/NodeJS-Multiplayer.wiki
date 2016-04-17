@@ -32,5 +32,16 @@ Paketti-kommunikaatio taas tarkoittaa clientin ja serverin välillä tapahtuvaa 
 Socket.IO on kaikista suosituin WebSocket-framework tällä hetkellä. Sen toiminta voidaan jakaa kahteen osaan: viestien **kuuntelu** (`socket.on`) ja viestien **lähetys** (`socket.emit`). Nämä toimivat molempiin suuntiin:
 * Serveri lähettää viestin -> client kuuntelee TAI
 * Client lähettää viestin -> serveri kuuntelee
+
 Viestien mukana voidaan lähettää dataa, ja vastaanotetulla datalla voidaan tehdä mitä lystää. Pieni esimerkki koodistani demonstroimaan tätä:
 
+**index.html**
+>     document.onkeydown = function(event){
+
+>         if(event.keyCode === 68) //d
+
+>             socket.emit('keyPress',{inputId:'right',state:true});
+
+>         else if ...
+
+Tätä siis kutsutaan aina, kun näppäintä painetaan. Mikäli painettu näppäin on `D`, lähetetään viesti serverille nimeltä `keyPress`, ja viestin datana lähetetään `inputId:'right'` kuvaamaan oikealle päin siirtymistä sekä `state:true`, joka kertoo, että näpäin on painettu alas (`state:false` lähetetään, kun näppäin nousee takaisin ylös).
