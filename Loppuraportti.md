@@ -1,6 +1,6 @@
 ## NodeJS-Multiplayer
 
-* WWW-palvelinohjelmointi harjoitustyö
+* WWW-palvelinohjelmoinnin harjoitustyö
 * Aleksi Vuorela (H8346 / IIO14S1)
 
 ## Johdanto
