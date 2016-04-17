@@ -56,3 +56,5 @@ Tätä funktiota kutsutaan aina, kun näppäintä painetaan. Mikäli painettu n�
 >         else if ...
 
 Tässä taas on serveri puolen koodia, jossa kuunnellaan viestiä nimeltä `keyPress`. Kun tälläinen viesti saapuu, tarkistetaan datan mukana tulleesta `inputId`:stä, mikä näppäin on kyseessä. Tämän perusteella päivitetään pelaajan `pressingRight` -ominaisuuden arvoksi se, mikä datan mukana tulleen `state`:n arvo on (true/false).
+
+Viestien lähetys ja vastaanotto toimii monella clientillä yhtäaikaa, joten useampi clientti voi lähettää saman aikaisesti viestin `keyPress` serverille omilla arvoillansa.
