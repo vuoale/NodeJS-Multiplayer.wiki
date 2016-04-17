@@ -23,6 +23,6 @@ Kyseessähän on palvelinohjelmoinnin kurssi, joten keskityin pelissä täysin m
 
 Pelin kommunikaatio voidaan jakaa kahteen osaan: **tiedosto** ja **paketti** -kommunikaatioon.
 
-Tiedosto-kommunikaatio tarkoittaa sitä, kun client pyytää serveriltä jotakin tiedosto, esimerkiksi _playerImage.png_. Tiedosto-kommunikaation hoitaa **ExpressJS**, ja sen käyttö jää vain noin kymmenelle koodi riville app.js:än alussa. Tämä johtuu siitä, että pelissä on vain yksi web-sivu (index.html), jota client pyytää.
+Tiedosto-kommunikaatio tarkoittaa sitä, kun client pyytää serveriltä jotakin tiedostoa, esimerkiksi _playerImage.png_. Tiedosto-kommunikaation hoitaa **ExpressJS**, ja sen käyttö jää vain noin kymmenelle koodi riville app.js:än alussa. Tämä johtuu siitä, että pelissä on vain yksi web-sivu (index.html), jota client pyytää.
 
 Paketti-kommunikaatio taas tarkoittaa clientin ja serverin välillä tapahtuvaa tiedonsiirtoa. Esimerkiksi client lähettää dataa serverille, kun inputtia tapahtuu asiakaspäässä. Serveri päässä lasketaan inputista johtuva pelaajan sijainnin muutos, ja lähetetään kaikille clienteille datana uusi sijainti, johon pelaaja sitten piirretään. Paketti-kommunikaatio on hyvin keskeisessä roolissa, ja sen hoitaa **Socket.IO**, josta seuraavaksi tarkemmin.
