@@ -1,1 +1,3 @@
-* [Suunnitelma](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Suunnitelma)
+1. [Suunnitelma](Suunnitelma)
+2. [Tuntikirjanpito](Tuntikirjanpito)
+3. [Loppuraportti](Loppuraportti)
