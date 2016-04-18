@@ -53,3 +53,7 @@ Tätä olisi voinut jatkaa vaikka kuinka pitkälle, mutta jo tämän tekemiseen 
 * Teen projektin yksin, joten vastuu kaikesta on itselläni
 * Työaika arvio: 50 h
 * [Tuntikirjanpito](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Tuntikirjanpito)
+
+## Muuta
+
+* Lopullisen tuotoksen [Loppuraportti](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Loppuraportti)
