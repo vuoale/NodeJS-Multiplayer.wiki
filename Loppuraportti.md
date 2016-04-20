@@ -88,10 +88,10 @@ Pelissä voidaan hakea myös Top 5 pelaajien pisteet Highscores-buttonilla. Mong
 
 Kuten jo aiemmin mainitsin, täytyy tietokantojen kanssa käyttää aina callbackejä viiveen takia. Tässä siis `getHighscores()` -funktiolle annetaan parametrina toinen funktio (cb), joka suoritetaan sen jälkeen, kun query tietokantaan on tehty ja tulos (res) saatu sieltä pihalle. Sitten tuon yhden kryptisen rivin selvitys:
 
-* **_db.account_** = valitaan tietokannasta taulu _account_
-* **_find({},{username:1,score:1})_** = haetaan taulusta kaikki usernamet ja scoret, ensimmäiseen tyhjään {} voisi laittaa hakuehtoja, kuten {score:100} (= haetaan vain ne, joiden score on 100)
-* **_sort({score:-1})_** = järjestetään tulokset suurimmasta pienimpään (-1 = descending, 1 = ascending)
-* **_limit(5,function(err,res)_** = otetaan vain 5 ylintä tulosta ja laitetaan ne muttujaan _res_ (mikäli virhe tapahtuu, se tulee muuttujaan _err_), jonka jälkeen suoritetaan parametrina tullut funktio _cb_, jolle annetaan parametrina _res_
+* **_db.account_** : valitaan tietokannasta taulu _account_
+* **_find({},{username:1,score:1})_** : haetaan taulusta kaikki usernamet ja scoret, ensimmäiseen tyhjään {} voisi laittaa hakuehtoja, kuten {score:100} (= haetaan vain ne, joiden score on 100)
+* **_sort({score:-1})_** : järjestetään tulokset scoren mukaan suurimmasta pienimpään (-1 = descending, 1 = ascending)
+* **_limit(5,function(err,res)_** : otetaan vain 5 ylintä tulosta ja laitetaan ne muttujaan _res_ (mikäli virhe tapahtuu, se tulee muuttujaan _err_), jonka jälkeen suoritetaan parametrina tullut funktio _cb_, jolle annetaan parametrina _res_
 
 ## Ajan käyttö
 
