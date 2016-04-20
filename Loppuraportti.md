@@ -108,3 +108,4 @@ Arvosanaksi antaisin itselleni työstä 5.
 ## Muuta
 
 * [Demo](http://nodejspeli.herokuapp.com/)
+* Demo laitettu pyörimään Herokussa, tietokanta MongoLabissa
