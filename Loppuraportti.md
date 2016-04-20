@@ -76,15 +76,15 @@ MongoDB-tietokannan käsittely on hoidettu NodeJS-moduulilla nimeltä [MongoJS](
 
 Funktioiden nimistä voikin jo päätellä, mitä ne tekevät. Kantani on hyvin pieni, vain yksi _collection_ (MongoDB:n termi taululle), johon tallennetaan käyttäjätunnus, salasana (plain text :blush:) sekä score. Käyttäjätunnus ja salasana tallennetaan kantaan rekisteröitymisen yhteydessä, siinä vaiheessa myös tarkastetaan, ettei samannimistä käyttäjää löydy jo. Kun peliin kirjaudutaan sisään, haetaan pelaajalle entinen score kannasta. Score tallentuu pelisession jälkeen automaattisesti kantaan kun clientti katkaisee yhteyden.
 
-Pelissä voidaan hakea myös Top 5 pelaajien pisteet Highscores-buttonilla. MongoDB:n syntaksi voi olla vähän kryptisen näköistä ensi kertalaiselle, kuten se oli itsellenikin aluksi. Otan esimerkkinä `getHighscores()` -funktion tähän, ja selvitän vähän mitä siinä tapahtuu:
+Pelissä voidaan hakea myös Top 5 pelaajien pisteet Highscores-buttonilla. MongoDB:n syntaksi voi olla vähän kryptisen näköistä ensi kertalaiselle, kuten se oli itsellenikin aluksi. Otan esimerkkinä `getHighscores()` -funktion, ja selvitän vähän mitä siinä tapahtuu:
 
-> var getHighscores = function(cb){
+>  var getHighscores = function(cb){
 
-> 	db.account.find({},{username:1,score:1}).sort({score:-1}).limit(5,function(err,res){
+>    db.account.find({},{username:1,score:1}).sort({score:-1}).limit(5,function(err,res){
 
-> 		cb(res);
+>      cb(res);
 
-> 	});
+>    });
 
 Kuten jo aiemmin mainitsin, täytyy tietokantojen kanssa käyttää aina callbackejä viiveen takia. Tässä siis `getHighscores()` -funktiolle annetaan parametrina toinen funktio (cb), joka suoritetaan sen jälkeen, kun query tietokantaan on tehty ja tulos (res) saatu sieltä pihalle. Sitten tuon yhden kryptisen rivin selvitys:
 
