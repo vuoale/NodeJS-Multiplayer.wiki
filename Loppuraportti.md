@@ -61,7 +61,7 @@ Viestien lähetys ja vastaanotto toimii monella clientillä yhtäaikaa, joten us
 
 ### Login
 
-Login-systeemi on tehty **MongoDB**:n avulla. Kun tietokannasta haetaan jotain tietoa funktiolla (esim. `isValidPassword()`, `isUsernameTaken()` ...), siinä esiintyy aina viivettä. Tästä viiveestä johtuen täytyy käyttää JavaScriptin **callback**-funktioita. Nämä ovat peräisin _funktionaalisesta ohjelmoinnista_, enkä niiden yksityiskohtiin tässä mene, sillä en itsekään hanskaa niitä vielä kovin hyvin. Tästä syystä johtuu myös parissa kohtaa koodiani esiintyvä ns. _"callback hell"_, josta varoittelen koodissa etukäteen. Lisätietoja aiheesta löytyy osoitteesta [http://callbackhell.com/](http://callbackhell.com/).
+Login-systeemi on tehty **MongoDB**:n avulla. Kun tietokannasta haetaan jotain tietoa funktiolla (esim. `isValidPassword()`, `isUsernameTaken()` ...), siinä esiintyy aina viivettä. Tästä viiveestä johtuen täytyy käyttää JavaScriptin **callback**-funktioita, jotka ovat peräisin _funktionaalisesta ohjelmoinnista.
 
 Long story short: Callback-funktiot eivät palauta vastausta heti, kuten normaalit funktiot, vaan vasta myöhemmin jonkin ajan kuluttua, esimerkiksi sitten, kun tiedot on saatu haettua tietokannasta.
 
