@@ -38,7 +38,7 @@ Tarkoituksella hieman liioiteltu, luultavasti tulen toteuttamaan vain luokat Ent
 
 ## Luokkamalli
 
-![]()
+![](https://raw.githubusercontent.com/vuoale/NodeJS-Multiplayer/master/img/luokkamalli.png)
 
 Luokkia lisäillään käsitemallista mikäli aikaa jää toteuttaa enemmän luokkia (tuskin).
 
