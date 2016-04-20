@@ -54,6 +54,10 @@ Tätä olisi voinut jatkaa vaikka kuinka pitkälle, mutta jo tämän tekemiseen 
 * Työaika arvio: 50 h
 * [Tuntikirjanpito](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Tuntikirjanpito)
 
+## Tietokanta
+
+Tietokanta tehdään MongoDB:llä, ja se on sen verran pieni (yksi taulu: username, password, score), että E&R -kaavion tekeminen olisi aivan turhaa. Tietokannan tekninen toteutus on kuvattu loppuraportissa tarkemmin.
+
 ## Muuta
 
 * [Loppuraportti](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Loppuraportti)
