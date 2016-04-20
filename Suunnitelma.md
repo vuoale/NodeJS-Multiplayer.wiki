@@ -57,3 +57,4 @@ Tätä olisi voinut jatkaa vaikka kuinka pitkälle, mutta jo tämän tekemiseen 
 ## Muuta
 
 * Lopullisen tuotoksen [Loppuraportti](https://github.com/vuoale/NodeJS-Multiplayer/wiki/Loppuraportti)
+* [Demo](http://nodejspeli.herokuapp.com/) (Pyörii Herokussa, tietokanta MongoLabissa)
